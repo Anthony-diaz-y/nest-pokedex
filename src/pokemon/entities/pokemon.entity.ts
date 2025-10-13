@@ -6,7 +6,7 @@ export class Pokemon extends Document {
   // id: string // Mongo me lo da
 
   @Prop({
-    unique: true,
+    unique: true,  
     index: true,
   })
   name: string;
